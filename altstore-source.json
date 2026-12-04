@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-04T10:19:32Z",
+          "localizedDescription": "新增过道可通行净宽过滤（解决室内两侧桌子误报），以及测试版自动记录与云端上传日志功能",
+          "downloadURL": "https://github.com/zhengchangr/Footing-Releases/releases/download/v1.0.3/GroundGuard-1.0.3.ipa",
+          "size": 197321489,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "3",
           "date": "2026-12-01T07:40:57Z",
