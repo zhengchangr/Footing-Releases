@@ -1,0 +1,38 @@
+{
+  "name": "Footing",
+  "subtitle": "地面危险检测辅助应用",
+  "description": "面向视障人士的 iOS 地面危险检测原型（工程名 GroundGuard），供 SideStore / AltStore 测试机一键更新。",
+  "identifier": "com.caoyun.GroundGuard.source",
+  "sourceURL": "https://raw.githubusercontent.com/zhengchangr/Footing-Releases/main/altstore-source.json",
+  "apps": [
+    {
+      "name": "Footing",
+      "bundleIdentifier": "com.caoyun.GroundGuard",
+      "developerName": "Footing",
+      "subtitle": "地面危险检测辅助工具",
+      "localizedDescription": "面向视障人士的离线地面危险检测原型，基于 3D 几何提示向下落差与大型占道障碍物。",
+      "iconURL": "https://raw.githubusercontent.com/zhengchangr/Footing-Releases/main/AppIcon.png",
+      "tintColor": "#111113",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-01T07:40:57Z",
+          "localizedDescription": "修复重新自动标定无反馈及单目原地不触发问题；修复 iOS 中文旁白仅读「按钮」问题；优化启动与切换检测视图的流畅度，消除主线程卡顿与卡死；修复近距离障碍物漏报及将背后地板误判为向下台阶的问题；统一优化应用内文案。",
+          "downloadURL": "https://github.com/zhengchangr/Footing-Releases/releases/download/v1.0.2/GroundGuard-1.0.2.ipa",
+          "size": 198420605,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "需要使用后置摄像头实时观察前方地面，以识别台阶、坑洞等地面危险。画面只在本机处理，不会上传。",
+          "NSMotionUsageDescription": "需要读取设备姿态，用来判断摄像头与地面的相对角度，从而准确估算危险的距离。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
