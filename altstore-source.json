@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.5",
+          "buildVersion": "6",
+          "date": "2026-12-05T06:14:11Z",
+          "localizedDescription": "1. 修复 LiDAR 隔帧掉回视觉纹理导致右上角闪烁与平地假坑洞；2. 修复向上台阶/楼梯因高度门槛漏报；3. 调高下坡角度门槛并抑制缓坡高频震动；4. 过滤侧边擦边假坑洞；5. 优化实测日志抓拍间隔。",
+          "downloadURL": "https://github.com/zhengchangr/Footing-Releases/releases/download/v1.0.5/GroundGuard-1.0.5.ipa",
+          "size": 197330370,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.4",
           "buildVersion": "5",
           "date": "2026-12-05T04:08:43Z",
