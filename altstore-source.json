@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "5",
+          "date": "2026-12-05T04:08:43Z",
+          "localizedDescription": "优化 LiDAR 硬件同步滤波与正前方走廊测距，修复室内目标分裂闪烁与近距失明，新增连续递减报距与 0.6 米停止提醒",
+          "downloadURL": "https://github.com/zhengchangr/Footing-Releases/releases/download/v1.0.4/GroundGuard-1.0.4.ipa",
+          "size": 197313331,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "4",
           "date": "2026-12-04T10:19:32Z",
