@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.6",
+          "buildVersion": "8",
+          "date": "2026-12-05T06:58:59Z",
+          "localizedDescription": "新增精确电量消耗监测：采用掉格边沿对齐算法消除 iOS 整数电量取整误差，自动剔除充电时段，并在「设置 → 性能与耗电」与「检测视图」实时展示耗电速率、预计续航及 App CPU/内存负载。",
+          "downloadURL": "https://github.com/zhengchangr/Footing-Releases/releases/download/v1.0.6/GroundGuard-1.0.6.ipa",
+          "size": 197367578,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.5",
           "buildVersion": "6",
           "date": "2026-12-05T06:14:11Z",
